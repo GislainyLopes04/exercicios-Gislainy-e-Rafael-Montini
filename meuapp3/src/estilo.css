@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.light-container,
+.dark-container{
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: 0.3s;
+}
+
+.light-container{
+    background-color: #f4f4f5;
+}
+
+.dark-container{
+    background-color: #18181b;
+}
+
+.card{
+    background-color: white;
+
+    width: 340px;
+
+    padding: 40px;
+
+    border-radius: 24px;
+
+    text-align: center;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.08);
+}
+
+.dark-container .card{
+    background-color: #27272a;
+}
+
+.card h1{
+    margin-bottom: 25px;
+
+    font-size: 28px;
+
+    font-weight: 600;
+
+    color: #18181b;
+}
+
+.dark-container .card h1{
+    color: white;
+}
+
+button{
+    border: none;
+
+    background-color: #18181b;
+
+    color: white;
+
+    padding: 14px 22px;
+
+    border-radius: 14px;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+button:hover{
+    transform: translateY(-2px);
+}
+
+.dark-container button{
+    background-color: white;
+    color: #18181b;
+}
